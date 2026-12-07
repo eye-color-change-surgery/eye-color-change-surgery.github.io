@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eye-color-change-surgery.github.io/sitemap.xml
